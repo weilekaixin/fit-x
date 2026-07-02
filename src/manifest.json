@@ -1,0 +1,29 @@
+{
+  "name": "Fit 健身饮食记录",
+  "appid": "__UNI__FIT0001",
+  "description": "健身饮食 + 训练日志，跨端：微信小程序 / H5",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "compatible": { "ignoreVersion": true }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "__comment_appid": "上线前填入你的小程序 appid；request 合法域名需在小程序后台配置为后端网关域名"
+  },
+  "h5": {
+    "title": "Fit 健身饮食记录",
+    "router": { "mode": "hash", "base": "./" },
+    "async": { "loading": "正在加载…" },
+    "__comment": "nginx 用 hash 路由无需 try_files 重写；若改 history 模式需加 try_files $uri /index.html"
+  },
+  "vueVersion": "3"
+}

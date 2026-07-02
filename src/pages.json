@@ -1,0 +1,37 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue",
+      "^qiun-(.*)": "@/uni_modules/qiun-data-charts/components/qiun-$1/qiun-$1.vue"
+    }
+  },
+  "pages": [
+    { "path": "pages/login/login", "style": { "navigationStyle": "custom", "navigationBarTextStyle": "black" } },
+    { "path": "pages/today/today", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/plans/plans", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/plans/train-plan-edit", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/plans/diet-plan-edit", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/team/team", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/me", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/profile-edit", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/bind", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/me/reminder", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/record/meal-select", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/record/food", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/record/food-detail", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/record/train-start", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/record/guided", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/history/history", "style": { "navigationStyle": "custom" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Fit",
+    "navigationBarBackgroundColor": "#E7ECF3",
+    "backgroundColor": "#F3F5F9",
+    "backgroundColorTop": "#E0EAFC",
+    "backgroundColorBottom": "#F3F5F9",
+    "app-plus": { "background": "#F3F5F9" }
+  },
+  "__comment_tabbar": "不使用原生 tabBar —— 因为中间「一键记录」是抬起的胶囊按钮，原生 tabBar 无法实现。改用自定义组件 components/TabBar.vue，在 today/plans/team/me 四个页面里渲染。"
+}

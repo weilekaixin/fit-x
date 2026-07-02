@@ -1,0 +1,12 @@
+node_modules/
+unpackage/
+dist/
+
+.DS_Store
+*.local
+*.log
+
+.env
+.env.local
+
+.hbuilderx
