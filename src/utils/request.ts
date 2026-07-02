@@ -8,7 +8,7 @@
 import { useUserStore } from '@/store/user'
 
 // TODO(上线): 改成真实网关。开发期可用本地/测试域名。
-export const BASE_URL = 'https://api.example.com/api'
+export const BASE_URL = 'http://localhost:10008/api'
 
 export interface ApiResp<T = unknown> {
   code: number
